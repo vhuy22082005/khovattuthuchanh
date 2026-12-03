@@ -18,6 +18,7 @@ class MainActivity : AppCompatActivity() {
         b = ActivityMainBinding.inflate(layoutInflater)
         setContentView(b.root)
         b.rvVatTu.layoutManager = LinearLayoutManager(this)
+        // Nút thêm
         b.btnThem.setOnClickListener { them_2108() }
     }
     private fun them_2108() {
